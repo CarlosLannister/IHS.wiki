@@ -4,3 +4,5 @@ Minicps is the work of Security of Cyber-Physical Systems group, [https://github
 
 Main repository seems to be abandoned so you should contribute to:
 [https://github.com/CarlosLannister/minicps](https://github.com/CarlosLannister/minicps)
+
+Just open a pull request with your contribution and we will look carefully to it. 
