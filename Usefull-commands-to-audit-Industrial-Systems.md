@@ -1,6 +1,6 @@
 # Nmap 
 
-# Discover assets
+## Discover assets
 nmap -sP 192.168.1.0/24
 
 ## Modbus
