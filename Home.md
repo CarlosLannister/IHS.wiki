@@ -1,7 +1,7 @@
 Welcome to the IHS wiki!
 
 If you are looking how to run IHS testbeds check this:
-* [https://github.com/CarlosLannister/IHS/wiki/1.-Installation-Tutorial](Instalation Tutorial)
+* [Installation-Tutorial](https://github.com/CarlosLannister/IHS/wiki/1.-Installation-Tutorial)
 
 If you are looking to run WaterTower testbed simulation check this:
 * [Water Tower Tutorial](https://github.com/CarlosLannister/IHS/wiki/2.-WaterTower-Tutorial)
