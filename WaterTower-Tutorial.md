@@ -22,6 +22,9 @@ Water Deposit subprocess are the followings:
 
 ### MiniCPS simulation
 1. Run `python init.py` script to generate the SQLite database containing the state information.
-2. Run `sudo python run.py `
+2. Run `sudo python run.py`
+3. Execute `xterm plc2` inside the mininet terminal in order to access plc2
+4. Run `python plc2.py` inside xterm terminal. You just started your fist PLC!!! :)
+5. Come back to mininet terminal and access plc1, `xterm plc1`
 
 
