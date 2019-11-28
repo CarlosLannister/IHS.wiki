@@ -26,5 +26,12 @@ Water Deposit subprocess are the followings:
 3. Execute `xterm plc2` inside the mininet terminal in order to access plc2
 4. Run `python plc2.py` inside xterm terminal. You just started your fist PLC!!! :)
 5. Come back to mininet terminal and access plc1, `xterm plc1`
+6. Run `python plc1.py` insede xterm terminal of plc1
+7. Come back to mininet terminal and access s1, `xterm s1`
+8. Run `python physical_process.py` 
 
+### Launching Scada Controller
+Outside mininet and xterm consoles, just run `python scada.py`. You should have now a website running on _http://localhost:5000/_
 
+### Instability  
+It is possible that doing some attacks reverberate in the stability of the system. If any scripts are halted just relaunch the script. Also, remember that plc2 should be running before plc1. plc1 connects to plc2. 
