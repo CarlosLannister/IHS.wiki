@@ -18,3 +18,10 @@ Water Deposit subprocess are the followings:
 * 
 *
 
+### Supply and Storage control
+
+### MiniCPS simulation
+1. Run `python init.py` script to generate the SQLite database containing the state information.
+2. Run `sudo python run.py `
+
+
